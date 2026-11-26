@@ -1,0 +1,5 @@
+FUTEBOL DO JK - V14
+
+Correção do sorteio de campo 11x11. O sorteio exige 2 goleiros e 20 jogadores de linha confirmados, monta exatamente 11 por time e salva no histórico unificado.
+
+Extraia esta pasta em um local novo e abra index.html. Se o navegador mantiver código antigo, feche a aba e abra novamente a pasta V14.

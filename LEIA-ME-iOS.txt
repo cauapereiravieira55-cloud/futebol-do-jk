@@ -1,0 +1,22 @@
+FUTEBOL DO JK — WEB APP PARA IPHONE (iOS)
+Baseado na V17 aprovada.
+
+COMO INSTALAR NO IPHONE
+1. Publique TODO o conteúdo desta pasta em um endereço HTTPS. Não funciona instalar pelo arquivo ZIP nem abrindo index.html como arquivo local.
+2. No iPhone, abra o endereço publicado usando o Safari (não Chrome).
+3. Toque em Compartilhar.
+4. Escolha "Adicionar à Tela de Início".
+5. Confirme o nome "Futebol JK" e toque em Adicionar.
+6. Abra pelo ícone criado na tela inicial.
+
+IMPORTANTE SOBRE HOSPEDAGEM
+- O site precisa estar em HTTPS para o modo instalável e o cache offline.
+- Esta pasta contém os arquivos prontos para hospedagem estática. Ainda não está publicada na internet.
+- Depois de publicar, teste primeiro no Safari. Abra uma vez com internet para carregar os arquivos; depois teste novamente.
+- Os dados do aplicativo ficam armazenados localmente no navegador/aparelho. Não desinstale nem limpe os dados do Safari sem exportar/guardar o que for importante.
+- A instalação como Web App não é um APK nem um aplicativo publicado na App Store.
+
+CONTEÚDO
+- Futebol de Quinta e Futebol de Campo 11x11.
+- Ícones e tela inicial adaptados para iOS.
+- Manifest e Service Worker com cache offline.
