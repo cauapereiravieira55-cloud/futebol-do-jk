@@ -24,19 +24,20 @@ function draw(){
    b=[chosen[1],...f.slice(6,12)];
    res=[...ks.filter(k=>!chosen.includes(k)),...f.slice(12)];
  }else if(ks.length===1){
-   // Com apenas um goleiro: um time fica com o goleiro + 6 jogadores;
-   // o outro joga com 7 jogadores de linha, que revezam no gol.
-   if(field.length<13)return alert('Com um goleiro, são necessários ao menos 13 jogadores de linha presentes.');
+   // Regra exclusiva do Futebol de Quinta: um time com goleiro + 6;
+   // o outro time com 6 jogadores de linha, sem goleiro.
+   if(field.length<12)return alert('Com um goleiro, são necessários ao menos 12 jogadores de linha presentes.');
    let f=shuffle(field);
    a=[ks[0],...f.slice(0,6)];
-   b=f.slice(6,13);
-   res=f.slice(13);
+   b=f.slice(6,12);
+   res=f.slice(12);
  }else{
+   // Sem goleiros: 6 jogadores em cada time; demais ficam na reserva.
    let f=shuffle(field);
-   if(f.length<14)return alert('Sem goleiros, são necessários ao menos 14 jogadores presentes.');
-   a=f.slice(0,7);
-   b=f.slice(7,14);
-   res=f.slice(14);
+   if(f.length<12)return alert('Sem goleiros, são necessários ao menos 12 jogadores presentes.');
+   a=f.slice(0,6);
+   b=f.slice(6,12);
+   res=f.slice(12);
  }
  let r={date:s.date,team1:a,team2:b,reserves:res,keepers:ks.length,rotationGoalkeeper:ks.length===1};
  s.last=r;s.history.push(r);save();show(r);
